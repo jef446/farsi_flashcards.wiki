@@ -19,6 +19,10 @@ Welcome to the farsi_flashcards wiki!
 
 `./venv/bin/pyhton3 boiler.py &`
 
+# Contributing
+
+The translations for these flashcards have been scraped using google translate. Ideally, a native speaker would verify and correct the translations. The files containing the translations are [python files located here](https://github.com/jef446/farsi_flashcards/tree/main/farsi_dict).
+
 # Webscraping
 
 If you are interested in webscraping to create the vocabulary dictionary, take a look at the [webscrape.py](https://github.com/jef446/farsi_flashcards/blob/main/webscrape.py)
